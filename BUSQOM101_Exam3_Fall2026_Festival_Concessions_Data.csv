@@ -1,0 +1,561 @@
+TransactionID,Festival,EventDate,DayType,Section,ItemCategory,ItemsPurchased,UnitPrice,TotalSpend,WaitTime_minutes,CustomerType,PaymentMethod,BoothID,StaffExperience_years,EventAttendance,DayOfWeek
+1,Riverbend,2025-07-18,Regular Day,General,Food,4,10.5,66.86,18,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+2,Skyline Sound,2025-06-13,Regular Day,VIP,Food,3,11.43,33.85,4.1,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+3,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,30.36,77.17,11.5,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+4,Riverbend,2025-07-18,Regular Day,General,Food,1,8.45,20.41,3.9,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+5,Skyline Sound,2025-06-15,Headliner Day,General,Food,3,13.09,38.13,5.6,Festival Pass Holder,Mobile Pay,4,6.3,31735,Sunday
+6,Riverbend,2025-07-20,Headliner Day,VIP,Food,3,10.83,68.17,16.2,Single-Day Ticket,Mobile Pay,4,6.3,28784,Sunday
+7,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,24.37,7.54,6.2,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+8,Riverbend,2025-07-19,Regular Day,General,Food,3,13.82,39.04,4.7,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+9,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,25.17,31.15,13.8,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+10,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,3,6.87,20.26,1,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+11,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,26.49,21.29,20,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+12,Riverbend,2025-07-20,Headliner Day,General,Merchandise,1,33.2,22.93,13.2,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+13,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,2,7.08,53.64,11.9,Single-Day Ticket,Cash,2,6.3,28784,Sunday
+14,Riverbend,2025-07-20,Headliner Day,VIP,Merchandise,2,32.03,48.86,19,Single-Day Ticket,Mobile Pay,4,6.3,28784,Sunday
+15,Skyline Sound,2025-06-14,Regular Day,General,Food,3,13.11,36.81,4.5,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+16,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,23.38,21.32,11.7,Single-Day Ticket,Cash,1,6.3,26677,Friday
+17,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,2,10.63,38.67,19.9,Single-Day Ticket,Credit Card,2,6.3,28784,Sunday
+18,Skyline Sound,2025-06-14,Regular Day,VIP,Beverage,2,7.29,15.66,4.8,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+19,Riverbend,2025-07-20,Headliner Day,General,Merchandise,1,33.82,37.3,7.6,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+20,Riverbend,2025-07-19,Regular Day,General,Merchandise,2,22.11,52.38,15,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+21,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,2,9.37,45.91,15.6,Festival Pass Holder,Credit Card,3,6.3,28784,Sunday
+22,Skyline Sound,2025-06-14,Regular Day,VIP,Beverage,1,7.7,3.71,2.7,Festival Pass Holder,Mobile Pay,3,6.3,21060,Saturday
+23,Riverbend,2025-07-20,Headliner Day,VIP,Food,2,10.85,18.64,10.5,Festival Pass Holder,Credit Card,3,6.3,28784,Sunday
+24,Riverbend,2025-07-20,Headliner Day,General,Food,1,12.52,37.53,16.2,Single-Day Ticket,Mobile Pay,2,6.3,28784,Sunday
+25,Riverbend,2025-07-18,Regular Day,General,Food,1,10.01,11.19,12.9,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+26,Skyline Sound,2025-06-14,Regular Day,VIP,Food,2,13.07,25.46,5.7,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+27,Skyline Sound,2025-06-14,Regular Day,VIP,Food,3,13.06,40.09,6.3,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+28,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,3,10.68,28.63,3.9,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+29,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,29.11,55.15,18.9,Festival Pass Holder,Mobile Pay,1,6.3,31735,Sunday
+30,Riverbend,2025-07-20,Headliner Day,General,Food,4,8.7,49.42,7,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+31,Riverbend,2025-07-19,Regular Day,VIP,Merchandise,1,26.85,24.75,5.4,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+32,Riverbend,2025-07-19,Regular Day,General,Beverage,3,6.71,58.35,11.4,Festival Pass Holder,Credit Card,2,6.3,27567,Saturday
+33,Skyline Sound,2025-06-14,Regular Day,Backstage,Food,2,12.13,26.08,3.8,Single-Day Ticket,Mobile Pay,4,6.3,21060,Saturday
+34,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,8.28,8.5,8.5,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+35,Skyline Sound,2025-06-13,Regular Day,VIP,Food,3,8.84,24.28,3.7,Single-Day Ticket,Mobile Pay,3,6.3,26677,Friday
+36,Skyline Sound,2025-06-14,Regular Day,VIP,Merchandise,1,26.18,22.97,25.6,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+37,Skyline Sound,2025-06-13,Regular Day,General,Food,3,11.13,31.86,5.8,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+38,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,7.4,16.03,7.7,Festival Pass Holder,Mobile Pay,3,6.3,31735,Sunday
+39,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,28.6,29.61,21.6,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+40,Riverbend,2025-07-19,Regular Day,General,Merchandise,1,25.23,2,8.6,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+41,Skyline Sound,2025-06-14,Regular Day,General,Food,2,8.65,14.94,5.7,Single-Day Ticket,Cash,1,6.3,21060,Saturday
+42,Riverbend,2025-07-19,Regular Day,General,Food,3,8.08,51.21,3.7,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+43,Riverbend,2025-07-20,Headliner Day,Backstage,Food,2,10.74,36.33,11.2,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+44,Skyline Sound,2025-06-14,Regular Day,General,Food,1,10.36,6.11,3.6,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+45,Riverbend,2025-07-19,Regular Day,General,Food,4,10.27,83.3,10.9,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+46,Riverbend,2025-07-18,Regular Day,General,Beverage,3,8.65,51.59,16.9,Festival Pass Holder,Mobile Pay,2,6.3,28527,Friday
+47,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,20.31,21.46,15.1,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+48,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,8.58,18.36,3.1,Single-Day Ticket,Cash,1,6.3,21060,Saturday
+49,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,8.11,37.17,7.9,Festival Pass Holder,Mobile Pay,1,6.3,28784,Sunday
+50,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,8.6,15.02,4.7,Festival Pass Holder,Cash,1,6.3,31735,Sunday
+51,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,33.19,39.56,15.2,Festival Pass Holder,Mobile Pay,4,6.3,21060,Saturday
+52,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,3,6.11,21.34,3.1,Single-Day Ticket,Cash,2,6.3,21060,Saturday
+53,Riverbend,2025-07-19,Regular Day,General,Beverage,3,9.82,47.65,4.6,Single-Day Ticket,Mobile Pay,1,6.3,27567,Saturday
+54,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,23.99,33.44,3.5,Single-Day Ticket,Credit Card,2,6.3,28527,Friday
+55,Riverbend,2025-07-18,Regular Day,VIP,Food,4,11.79,42.88,10.8,Festival Pass Holder,Credit Card,4,6.3,28527,Friday
+56,Riverbend,2025-07-19,Regular Day,VIP,Food,4,13.57,66.23,7.3,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+57,Skyline Sound,2025-06-13,Regular Day,General,Food,4,8.25,30.47,3.7,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+58,Riverbend,2025-07-18,Regular Day,General,Food,4,10.67,48.66,2.4,Single-Day Ticket,Mobile Pay,1,6.3,28527,Friday
+59,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,22.05,39.18,23.6,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+60,Skyline Sound,2025-06-13,Regular Day,General,Food,3,10.02,23.94,2.6,Festival Pass Holder,Mobile Pay,4,6.3,26677,Friday
+61,Riverbend,2025-07-19,Regular Day,General,Beverage,1,6.08,36.67,17.7,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+62,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,8.26,22.35,3.3,Festival Pass Holder,Cash,2,6.3,31735,Sunday
+63,Riverbend,2025-07-20,Headliner Day,General,Food,1,9.94,11.86,20.2,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+64,Riverbend,2025-07-19,Regular Day,General,Food,4,10.88,52.9,3.4,Festival Pass Holder,Credit Card,3,6.3,27567,Saturday
+65,Riverbend,2025-07-19,Regular Day,Backstage,Beverage,1,8.37,58.18,17.6,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+66,Riverbend,2025-07-18,Regular Day,General,Beverage,3,6.65,55.27,5.3,Single-Day Ticket,Mobile Pay,4,6.3,28527,Friday
+67,Riverbend,2025-07-18,Regular Day,General,Food,1,13.67,23.21,12,Festival Pass Holder,Mobile Pay,2,6.3,28527,Friday
+68,Skyline Sound,2025-06-14,Regular Day,General,Food,1,9.59,9.62,4.4,Single-Day Ticket,Cash,2,6.3,21060,Saturday
+69,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,21.27,45.2,25.4,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+70,Skyline Sound,2025-06-13,Regular Day,General,Food,3,10.54,34.99,8.1,Festival Pass Holder,Mobile Pay,1,6.3,26677,Friday
+71,Skyline Sound,2025-06-14,Regular Day,VIP,Merchandise,1,27.03,26,22.7,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+72,Skyline Sound,2025-06-13,Regular Day,VIP,Food,4,13.83,55.42,3.1,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+73,Riverbend,2025-07-18,Regular Day,VIP,Food,4,11.03,58.87,11.1,Single-Day Ticket,Credit Card,2,6.3,28527,Friday
+74,Skyline Sound,2025-06-15,Headliner Day,Backstage,Beverage,1,10.3,11.96,4.8,Festival Pass Holder,Credit Card,4,6.3,31735,Sunday
+75,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,1,7.4,7,3.9,Festival Pass Holder,Mobile Pay,1,6.3,21060,Saturday
+76,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,2,10.28,20.2,2.7,Single-Day Ticket,Mobile Pay,4,6.3,21060,Saturday
+77,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,8.65,30.09,5.3,Festival Pass Holder,Credit Card,3,6.3,31735,Sunday
+78,Riverbend,2025-07-20,Headliner Day,General,Merchandise,1,33.67,32.19,4.5,Single-Day Ticket,Cash,1,6.3,28784,Sunday
+79,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,7.51,36.4,15.8,Single-Day Ticket,Credit Card,3,6.3,28784,Sunday
+80,Riverbend,2025-07-19,Regular Day,General,Food,1,8.19,53.83,18,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+81,Riverbend,2025-07-20,Headliner Day,General,Food,2,9.2,22.23,3.8,Single-Day Ticket,Mobile Pay,2,6.3,28784,Sunday
+82,Skyline Sound,2025-06-14,Regular Day,VIP,Food,2,12.08,29.03,2.6,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+83,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,9.37,34.3,4.6,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+84,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,9.58,19.39,9.1,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+85,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,7.74,11.9,6.4,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+86,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,12.3,22.53,7.9,Festival Pass Holder,Credit Card,3,6.3,31735,Sunday
+87,Riverbend,2025-07-19,Regular Day,General,Merchandise,1,25.06,23.62,5.3,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+88,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,2,10.26,21.71,4.5,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+89,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,22.99,28.84,18.6,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+90,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,2,10.5,18.99,2.3,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+91,Skyline Sound,2025-06-14,Regular Day,General,Food,2,8.23,19.17,3.6,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+92,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,8.47,59.22,19.8,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+93,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,7.19,16.49,1.4,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+94,Skyline Sound,2025-06-15,Headliner Day,VIP,Merchandise,1,30.46,27.58,17.3,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+95,Skyline Sound,2025-06-13,Regular Day,VIP,Beverage,2,10.03,24.28,3.6,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+96,Riverbend,2025-07-18,Regular Day,General,Beverage,1,10.68,44.27,14.8,Festival Pass Holder,Cash,3,6.3,28527,Friday
+97,Skyline Sound,2025-06-14,Regular Day,Backstage,Merchandise,1,29.95,31.75,25.4,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+98,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,9.57,19.75,4.5,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+99,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,3,10.05,30.83,5.1,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+100,Riverbend,2025-07-19,Regular Day,General,Beverage,3,6.81,43.4,10.3,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+101,Riverbend,2025-07-19,Regular Day,General,Beverage,1,8.67,28.7,7.4,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+102,Riverbend,2025-07-19,Regular Day,VIP,Merchandise,2,22.49,28.05,4.5,Single-Day Ticket,Mobile Pay,2,6.3,27567,Saturday
+103,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,8.08,13.61,2.6,Single-Day Ticket,Cash,3,6.3,31735,Sunday
+104,Riverbend,2025-07-19,Regular Day,General,Food,3,13.57,40.04,17.5,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+105,Riverbend,2025-07-19,Regular Day,General,Beverage,2,6.2,17.62,3.6,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+106,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,6.54,29.77,12.7,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+107,Skyline Sound,2025-06-13,Regular Day,VIP,Merchandise,2,23.83,47.58,14.3,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+108,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,1,6.16,6.81,4.6,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+109,Skyline Sound,2025-06-13,Regular Day,VIP,Food,2,9.16,19.82,6.5,Festival Pass Holder,Cash,2,6.3,26677,Friday
+110,Riverbend,2025-07-18,Regular Day,General,Beverage,1,7.89,15.9,9.5,Festival Pass Holder,Mobile Pay,3,6.3,28527,Friday
+111,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,10.03,24.46,8.8,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+112,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,9.97,19.14,10.5,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+113,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,6.13,4.83,6.1,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+114,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,7.01,35.65,15.1,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+115,Skyline Sound,2025-06-14,Regular Day,Backstage,Merchandise,1,33.87,28.36,22,Single-Day Ticket,Mobile Pay,4,6.3,21060,Saturday
+116,Riverbend,2025-07-19,Regular Day,VIP,Food,4,13.57,46.58,11.8,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+117,Riverbend,2025-07-18,Regular Day,VIP,Food,1,11.19,31.75,6.5,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+118,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,24.4,5.79,3.6,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+119,Skyline Sound,2025-06-13,Regular Day,General,Food,1,12.59,15.94,7.5,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+120,Riverbend,2025-07-18,Regular Day,General,Food,4,13.07,67.42,5.9,Festival Pass Holder,Cash,3,6.3,28527,Friday
+121,Riverbend,2025-07-19,Regular Day,General,Food,2,10.61,21.52,3,Single-Day Ticket,Credit Card,4,6.3,27567,Saturday
+122,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,9.83,51.07,13.1,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+123,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,24.32,52,14.9,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+124,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,33.01,64.62,22.1,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+125,Skyline Sound,2025-06-15,Headliner Day,Backstage,Beverage,2,10.97,24.54,4.5,Festival Pass Holder,Credit Card,2,6.3,31735,Sunday
+126,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,12.62,10.61,5,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+127,Skyline Sound,2025-06-15,Headliner Day,Backstage,Food,1,11.94,10.51,6.6,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+128,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,6.17,3.77,6.1,Single-Day Ticket,Mobile Pay,2,6.3,21060,Saturday
+129,Skyline Sound,2025-06-13,Regular Day,General,Food,3,12.8,39.43,6.2,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+130,Riverbend,2025-07-20,Headliner Day,General,Food,4,11.61,64.33,6.9,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+131,Skyline Sound,2025-06-13,Regular Day,General,Food,3,8.59,25.22,7.9,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+132,Riverbend,2025-07-19,Regular Day,General,Food,4,9.66,43.81,14.4,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+133,Riverbend,2025-07-18,Regular Day,General,Beverage,3,6.21,32.62,11.4,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+134,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,2,8.24,17.66,5.6,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+135,Riverbend,2025-07-19,Regular Day,General,Food,2,10.36,60.73,14,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+136,Skyline Sound,2025-06-13,Regular Day,General,Beverage,1,8.13,9.31,2,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+137,Riverbend,2025-07-18,Regular Day,General,Beverage,1,7.35,24.19,14.2,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+138,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,32.51,67.32,22.4,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+139,Riverbend,2025-07-19,Regular Day,General,Beverage,3,7.64,44.92,13.3,Festival Pass Holder,Cash,3,6.3,27567,Saturday
+140,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,8.51,15.89,5.5,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+141,Skyline Sound,2025-06-13,Regular Day,Backstage,Merchandise,1,23.6,20.72,16.1,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+142,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,2,11.02,26.27,6.2,Festival Pass Holder,Credit Card,4,6.3,31735,Sunday
+143,Riverbend,2025-07-19,Regular Day,VIP,Food,1,10.11,2,11.1,Single-Day Ticket,Mobile Pay,2,6.3,27567,Saturday
+144,Riverbend,2025-07-20,Headliner Day,General,Food,1,11.39,32.88,9.4,Festival Pass Holder,Credit Card,4,6.3,28784,Sunday
+145,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,10.12,18.85,1.7,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+146,Skyline Sound,2025-06-13,Regular Day,Backstage,Food,2,9.54,17.85,5.9,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+147,Skyline Sound,2025-06-13,Regular Day,General,Food,3,12.71,43.21,4.6,Festival Pass Holder,Mobile Pay,2,6.3,26677,Friday
+148,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,33.55,64.96,12.9,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+149,Skyline Sound,2025-06-15,Headliner Day,General,Food,3,8.85,24.51,5.9,Festival Pass Holder,Cash,4,6.3,31735,Sunday
+150,Skyline Sound,2025-06-13,Regular Day,VIP,Food,4,11.16,44.25,8.3,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+151,Riverbend,2025-07-19,Regular Day,General,Food,3,12.91,39.88,2.1,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+152,Riverbend,2025-07-18,Regular Day,VIP,Food,1,11.5,12.83,4.9,Festival Pass Holder,Cash,1,6.3,28527,Friday
+153,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,2,13.58,22.44,7.5,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+154,Riverbend,2025-07-20,Headliner Day,General,Food,2,8.69,34.77,19.7,Single-Day Ticket,Credit Card,3,6.3,28784,Sunday
+155,Skyline Sound,2025-06-15,Headliner Day,Backstage,Food,2,12.33,28.5,9.1,Festival Pass Holder,Mobile Pay,3,6.3,31735,Sunday
+156,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,6.29,41.8,16,Festival Pass Holder,Credit Card,1,6.3,28784,Sunday
+157,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,31.42,32.77,24.5,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+158,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,6.34,35.58,14.1,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+159,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,2,7.29,33.79,16.7,Single-Day Ticket,Mobile Pay,4,6.3,28527,Friday
+160,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,9.31,51.37,7.6,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+161,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,33.12,32.56,28.6,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+162,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,10.47,24.2,14.8,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+163,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,24.53,27.82,21,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+164,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,28.23,26.06,23.7,Single-Day Ticket,Cash,3,6.3,31735,Sunday
+165,Riverbend,2025-07-19,Regular Day,General,Beverage,2,8.21,20.42,4.4,Festival Pass Holder,Credit Card,3,6.3,27567,Saturday
+166,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,6.78,20.37,2.1,Festival Pass Holder,Mobile Pay,4,6.3,26677,Friday
+167,Riverbend,2025-07-20,Headliner Day,Backstage,Food,3,14,48.49,13.9,Festival Pass Holder,Mobile Pay,2,6.3,28784,Sunday
+168,Riverbend,2025-07-18,Regular Day,General,Food,1,10.73,26.08,9.1,Festival Pass Holder,Mobile Pay,4,6.3,28527,Friday
+169,Skyline Sound,2025-06-13,Regular Day,VIP,Beverage,1,8.41,14.69,1.9,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+170,Riverbend,2025-07-19,Regular Day,General,Beverage,3,10.61,45.73,8,Single-Day Ticket,Cash,4,6.3,27567,Saturday
+171,Skyline Sound,2025-06-13,Regular Day,General,Food,4,8.68,27.59,3.9,Festival Pass Holder,Mobile Pay,3,6.3,26677,Friday
+172,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,10.65,11.63,6.6,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+173,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,7.57,15.25,2.5,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+174,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,3,7.78,53.03,17.4,Festival Pass Holder,Credit Card,4,6.3,28527,Friday
+175,Skyline Sound,2025-06-15,Headliner Day,General,Food,3,10.5,32.24,10.5,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+176,Skyline Sound,2025-06-14,Regular Day,General,Food,2,9.14,18.19,6.9,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+177,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,23.55,46.94,13.8,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+178,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,3,9.53,55.27,13.4,Single-Day Ticket,Mobile Pay,4,6.3,28784,Sunday
+179,Riverbend,2025-07-19,Regular Day,General,Merchandise,2,20.54,23.24,6.3,Festival Pass Holder,Mobile Pay,4,6.3,27567,Saturday
+180,Riverbend,2025-07-18,Regular Day,General,Beverage,1,9.27,7.57,5.6,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+181,Riverbend,2025-07-20,Headliner Day,VIP,Merchandise,1,29.18,54.77,5.2,Single-Day Ticket,Credit Card,3,6.3,28784,Sunday
+182,Riverbend,2025-07-19,Regular Day,VIP,Food,2,8.56,28.28,12.5,Festival Pass Holder,Mobile Pay,1,6.3,27567,Saturday
+183,Skyline Sound,2025-06-15,Headliner Day,Backstage,Food,4,12.49,50.26,8.7,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+184,Skyline Sound,2025-06-15,Headliner Day,General,Food,4,13.26,48.55,5.7,Festival Pass Holder,Cash,4,6.3,31735,Sunday
+185,Riverbend,2025-07-19,Regular Day,General,Beverage,2,7.6,34.59,9.3,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+186,Riverbend,2025-07-20,Headliner Day,General,Merchandise,1,25.16,15.79,12.6,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+187,Skyline Sound,2025-06-13,Regular Day,Backstage,Food,4,9.78,37.79,5.5,Festival Pass Holder,Credit Card,2,6.3,26677,Friday
+188,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,6.3,15.74,6.4,Festival Pass Holder,Cash,2,6.3,26677,Friday
+189,Riverbend,2025-07-19,Regular Day,VIP,Food,2,9.53,31.38,2.8,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+190,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,10.32,22.35,5.2,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+191,Riverbend,2025-07-19,Regular Day,General,Food,1,9.57,2,6.1,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+192,Skyline Sound,2025-06-14,Regular Day,VIP,Food,1,11.76,17.27,3.8,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+193,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,24.84,21.26,15,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+194,Riverbend,2025-07-20,Headliner Day,VIP,Food,2,11.2,59.7,16.4,Festival Pass Holder,Credit Card,1,6.3,28784,Sunday
+195,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,25.3,53.66,23.7,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+196,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,8.94,28.55,2.7,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+197,Riverbend,2025-07-20,Headliner Day,General,Food,2,11.13,19.6,6.4,Single-Day Ticket,Mobile Pay,2,6.3,28784,Sunday
+198,Riverbend,2025-07-19,Regular Day,General,Food,4,13.46,63.87,17,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+199,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,20.82,40.23,16.1,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+200,Skyline Sound,2025-06-14,Regular Day,General,Food,4,10.57,42.37,6.2,Single-Day Ticket,Cash,4,6.3,21060,Saturday
+201,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,33.81,30.08,9.2,Single-Day Ticket,Mobile Pay,1,6.3,28527,Friday
+202,Riverbend,2025-07-18,Regular Day,General,Food,3,10.75,21.95,12.1,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+203,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,8.81,12.18,1.1,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+204,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,21.77,21.53,16.2,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+205,Skyline Sound,2025-06-15,Headliner Day,General,Food,3,11.05,31.7,5.3,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+206,Skyline Sound,2025-06-13,Regular Day,General,Food,4,12.34,47.68,5.4,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+207,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,28.81,58.7,16.1,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+208,Riverbend,2025-07-18,Regular Day,VIP,Food,4,11.67,44.08,10.7,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+209,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,2,10.21,13.65,3,Single-Day Ticket,Cash,4,6.3,31735,Sunday
+210,Skyline Sound,2025-06-14,Regular Day,General,Beverage,3,10.35,32.27,4.3,Single-Day Ticket,Mobile Pay,1,6.3,21060,Saturday
+211,Riverbend,2025-07-19,Regular Day,General,Food,1,11.34,37.59,16.4,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+212,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,7.08,17.69,6.6,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+213,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,29.08,25.64,14.4,Festival Pass Holder,Mobile Pay,4,6.3,21060,Saturday
+214,Riverbend,2025-07-20,Headliner Day,General,Food,4,10.52,63.23,17.1,Festival Pass Holder,Credit Card,4,6.3,28784,Sunday
+215,Riverbend,2025-07-19,Regular Day,General,Beverage,1,7.7,12.75,15.5,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+216,Riverbend,2025-07-20,Headliner Day,General,Food,1,12.22,5,4.2,Festival Pass Holder,Mobile Pay,3,6.3,28784,Sunday
+217,Skyline Sound,2025-06-14,Regular Day,VIP,Food,2,8.56,14.87,6.7,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+218,Skyline Sound,2025-06-13,Regular Day,General,Beverage,1,10.44,12.97,2.6,Single-Day Ticket,Mobile Pay,2,6.3,26677,Friday
+219,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,22.8,41.03,19.9,Festival Pass Holder,Mobile Pay,4,6.3,28784,Sunday
+220,Skyline Sound,2025-06-14,Regular Day,VIP,Food,4,9.75,37.66,3.2,Single-Day Ticket,Cash,2,6.3,21060,Saturday
+221,Skyline Sound,2025-06-14,Regular Day,Backstage,Food,1,12.25,18.11,4.3,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+222,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,9.05,28.21,5.1,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+223,Riverbend,2025-07-18,Regular Day,General,Beverage,1,7.5,22.2,4.9,Single-Day Ticket,Credit Card,2,6.3,28527,Friday
+224,Riverbend,2025-07-19,Regular Day,General,Food,2,8.24,20.36,2,Festival Pass Holder,Credit Card,2,6.3,27567,Saturday
+225,Skyline Sound,2025-06-13,Regular Day,General,Food,1,8.26,6.47,4.3,Festival Pass Holder,Credit Card,2,6.3,26677,Friday
+226,Riverbend,2025-07-20,Headliner Day,Backstage,Beverage,3,6.02,12.36,5.3,Festival Pass Holder,Mobile Pay,3,6.3,28784,Sunday
+227,Skyline Sound,2025-06-15,Headliner Day,General,Food,4,13.69,57.67,4.6,Festival Pass Holder,Cash,3,6.3,31735,Sunday
+228,Riverbend,2025-07-20,Headliner Day,General,Food,3,12.54,44.2,5.5,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+229,Riverbend,2025-07-20,Headliner Day,General,Food,1,10.92,16.1,5,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+230,Skyline Sound,2025-06-14,Regular Day,General,Food,2,10.62,20.83,8.2,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+231,Skyline Sound,2025-06-13,Regular Day,VIP,Beverage,1,8.61,10.82,4,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+232,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,26.04,21.38,15.5,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+233,Riverbend,2025-07-19,Regular Day,General,Beverage,1,10.49,18.76,11.6,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+234,Riverbend,2025-07-20,Headliner Day,Backstage,Beverage,2,10.98,26.34,15.2,Festival Pass Holder,Credit Card,1,6.3,28784,Sunday
+235,Riverbend,2025-07-18,Regular Day,VIP,Merchandise,2,25.39,47.78,3.5,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+236,Riverbend,2025-07-19,Regular Day,General,Food,1,9.08,28.76,5,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+237,Skyline Sound,2025-06-14,Regular Day,General,Food,4,9.72,32.27,1.3,Festival Pass Holder,Mobile Pay,2,6.3,21060,Saturday
+238,Riverbend,2025-07-18,Regular Day,General,Merchandise,1,22.44,14.8,17.8,Single-Day Ticket,Mobile Pay,1,6.3,28527,Friday
+239,Skyline Sound,2025-06-13,Regular Day,General,Food,1,10.98,10.58,8,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+240,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,32.87,64.32,24.3,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+241,Riverbend,2025-07-18,Regular Day,General,Beverage,3,6.33,19.6,2.6,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+242,Riverbend,2025-07-18,Regular Day,VIP,Food,1,10.42,54.12,15.9,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+243,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,3,7.31,22.87,2.4,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+244,Skyline Sound,2025-06-13,Regular Day,VIP,Food,1,13.92,15.34,5.8,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+245,Riverbend,2025-07-19,Regular Day,Backstage,Food,2,9.19,21.21,6.1,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+246,Riverbend,2025-07-18,Regular Day,VIP,Food,1,11.44,32.55,9.9,Festival Pass Holder,Mobile Pay,4,6.3,28527,Friday
+247,Riverbend,2025-07-18,Regular Day,VIP,Food,2,11.48,23.45,4.8,Festival Pass Holder,Mobile Pay,3,6.3,28527,Friday
+248,Skyline Sound,2025-06-14,Regular Day,VIP,Merchandise,1,25.27,24.42,14.6,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+249,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,21.94,23.77,26.1,Single-Day Ticket,Mobile Pay,4,6.3,31735,Sunday
+250,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,26,47.11,15.1,Single-Day Ticket,Mobile Pay,2,6.3,21060,Saturday
+251,Riverbend,2025-07-20,Headliner Day,General,Food,1,13.21,39.94,7.2,Festival Pass Holder,Mobile Pay,2,6.3,28784,Sunday
+252,Riverbend,2025-07-19,Regular Day,General,Food,3,10.22,37.45,2.4,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+253,Skyline Sound,2025-06-14,Regular Day,General,Food,3,8.41,29.07,4.1,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+254,Skyline Sound,2025-06-14,Regular Day,General,Food,3,9.02,23.83,6.1,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+255,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,30.19,57.61,23.4,Festival Pass Holder,Credit Card,4,6.3,31735,Sunday
+256,Riverbend,2025-07-20,Headliner Day,General,Food,1,9.73,6.15,6.6,Single-Day Ticket,Credit Card,2,6.3,28784,Sunday
+257,Riverbend,2025-07-20,Headliner Day,General,Food,1,8.4,37.47,19.1,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+258,Skyline Sound,2025-06-15,Headliner Day,VIP,Merchandise,2,32.08,64.36,25.3,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+259,Skyline Sound,2025-06-14,Regular Day,VIP,Food,3,8.53,24.2,7.9,Festival Pass Holder,Mobile Pay,2,6.3,21060,Saturday
+260,Riverbend,2025-07-19,Regular Day,General,Food,4,8.14,49.77,16.9,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+261,Skyline Sound,2025-06-15,Headliner Day,General,Food,4,13.12,48.68,6.1,Festival Pass Holder,Mobile Pay,4,6.3,31735,Sunday
+262,Riverbend,2025-07-18,Regular Day,General,Beverage,1,7.17,15.37,3,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+263,Skyline Sound,2025-06-14,Regular Day,VIP,Merchandise,1,25.97,24.57,11.8,Single-Day Ticket,Mobile Pay,1,6.3,21060,Saturday
+264,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,3,12.77,36.25,7.2,Festival Pass Holder,Credit Card,2,6.3,31735,Sunday
+265,Riverbend,2025-07-19,Regular Day,General,Merchandise,2,27.01,57.97,14.7,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+266,Skyline Sound,2025-06-13,Regular Day,VIP,Merchandise,1,33.85,33.6,20,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+267,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,31.63,35.44,21.3,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+268,Skyline Sound,2025-06-13,Regular Day,General,Food,1,8.31,6.71,2.3,Single-Day Ticket,Mobile Pay,4,6.3,26677,Friday
+269,Skyline Sound,2025-06-15,Headliner Day,Backstage,Food,2,13.32,27.37,6.6,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+270,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,29.31,29.14,24.6,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+271,Skyline Sound,2025-06-13,Regular Day,General,Food,4,9.58,33.23,6.4,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+272,Skyline Sound,2025-06-14,Regular Day,General,Beverage,3,8.09,28.56,3.3,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+273,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,27.3,26.89,15.7,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+274,Riverbend,2025-07-20,Headliner Day,Backstage,Food,2,10.77,45.83,12.5,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+275,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,2,7.53,23.83,9,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+276,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,23.51,23.02,13.2,Festival Pass Holder,Mobile Pay,4,6.3,21060,Saturday
+277,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,22.1,41.6,12.4,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+278,Skyline Sound,2025-06-14,Regular Day,VIP,Beverage,2,10.36,24.43,2.1,Single-Day Ticket,Credit Card,3,6.3,21060,Saturday
+279,Riverbend,2025-07-18,Regular Day,General,Beverage,1,6.67,23.83,6.6,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+280,Riverbend,2025-07-18,Regular Day,VIP,Beverage,2,9.47,35.76,7.7,Single-Day Ticket,Cash,3,6.3,28527,Friday
+281,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,23.33,50.73,19.2,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+282,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,22.11,47.69,19,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+283,Skyline Sound,2025-06-13,Regular Day,VIP,Merchandise,2,20.66,43.62,14.4,Single-Day Ticket,Mobile Pay,4,6.3,26677,Friday
+284,Skyline Sound,2025-06-13,Regular Day,General,Food,1,12.57,8.3,6,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+285,Riverbend,2025-07-18,Regular Day,General,Food,1,8.27,21.17,14.8,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+286,Skyline Sound,2025-06-13,Regular Day,General,Food,4,12.49,46.95,8.1,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+287,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,8.96,11.14,5.7,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+288,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,9.78,10.29,5.1,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+289,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,6.05,13.98,1,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+290,Skyline Sound,2025-06-13,Regular Day,Backstage,Food,2,11.57,22.57,1.9,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+291,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,1,7.29,7.22,11,Festival Pass Holder,Mobile Pay,1,6.3,28527,Friday
+292,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,22.65,45.14,10.5,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+293,Riverbend,2025-07-18,Regular Day,General,Food,3,11.33,27.7,13.1,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+294,Skyline Sound,2025-06-15,Headliner Day,VIP,Merchandise,1,28.35,29.94,14.4,Festival Pass Holder,Mobile Pay,1,6.3,31735,Sunday
+295,Riverbend,2025-07-19,Regular Day,Backstage,Beverage,1,9.77,25.55,7.4,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+296,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,10.46,65.17,8.5,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+297,Riverbend,2025-07-19,Regular Day,General,Food,2,9.48,38.42,5,Single-Day Ticket,Credit Card,3,6.3,27567,Saturday
+298,Riverbend,2025-07-19,Regular Day,General,Beverage,3,8.78,43.76,14.2,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+299,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,24.62,53.71,18.6,Single-Day Ticket,Cash,3,6.3,28784,Sunday
+300,Riverbend,2025-07-19,Regular Day,General,Beverage,1,10.66,2,4.2,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+301,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,33.64,32.57,18.8,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+302,Skyline Sound,2025-06-15,Headliner Day,VIP,Merchandise,2,25.84,52.68,21.1,Festival Pass Holder,Mobile Pay,1,6.3,31735,Sunday
+303,Skyline Sound,2025-06-14,Regular Day,VIP,Food,1,10.92,4.45,5.8,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+304,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,2,6.54,12.97,7.4,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+305,Riverbend,2025-07-18,Regular Day,General,Food,2,11.17,22.33,10.5,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+306,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,20.94,21.24,18.4,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+307,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,4,8.74,31.73,8.4,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+308,Riverbend,2025-07-20,Headliner Day,VIP,Food,4,9.19,57.48,8.6,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+309,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,21.36,42.78,12.5,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+310,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,4,13.4,57.8,7.5,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+311,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,20.96,41.94,16.4,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+312,Skyline Sound,2025-06-13,Regular Day,VIP,Food,3,12.15,34.14,5.1,Single-Day Ticket,Mobile Pay,3,6.3,26677,Friday
+313,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,30.6,60.46,23.9,Single-Day Ticket,Mobile Pay,1,6.3,26677,Friday
+314,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,31.59,59.15,20.4,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
+315,Skyline Sound,2025-06-13,Regular Day,General,Food,4,11.52,47.3,7.9,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+316,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,24.51,50.79,16.2,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+317,Skyline Sound,2025-06-14,Regular Day,General,Food,4,13.74,62.37,1.6,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+318,Riverbend,2025-07-19,Regular Day,General,Beverage,3,8.94,33.2,7.1,Single-Day Ticket,Mobile Pay,2,6.3,27567,Saturday
+319,Skyline Sound,2025-06-13,Regular Day,General,Beverage,1,8.19,7.39,2.6,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+320,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,2,9.78,20.77,4.5,Festival Pass Holder,Credit Card,1,6.3,28784,Sunday
+321,Riverbend,2025-07-20,Headliner Day,General,Food,2,8.96,28.96,3.4,Festival Pass Holder,Cash,1,6.3,28784,Sunday
+322,Skyline Sound,2025-06-14,Regular Day,General,Food,4,9.21,37.99,4.5,Festival Pass Holder,Mobile Pay,3,6.3,21060,Saturday
+323,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,3,8.41,25.07,6.1,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+324,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,8.86,20.98,4.3,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+325,Riverbend,2025-07-18,Regular Day,General,Beverage,1,8.02,12.8,6.7,Single-Day Ticket,Credit Card,2,6.3,28527,Friday
+326,Riverbend,2025-07-18,Regular Day,VIP,Food,1,11.5,27.78,3,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+327,Riverbend,2025-07-20,Headliner Day,VIP,Food,4,11.94,66.79,15.5,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+328,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,30.08,60.12,14.8,Festival Pass Holder,Credit Card,3,6.3,31735,Sunday
+329,Riverbend,2025-07-20,Headliner Day,VIP,Food,1,12.74,18.5,8.5,Single-Day Ticket,Credit Card,3,6.3,28784,Sunday
+330,Skyline Sound,2025-06-13,Regular Day,General,Food,3,11.75,42.53,2.6,Single-Day Ticket,Cash,1,6.3,26677,Friday
+331,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,28.49,27.99,13.3,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+332,Skyline Sound,2025-06-13,Regular Day,VIP,Food,3,8.61,26.72,5.5,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+333,Riverbend,2025-07-18,Regular Day,General,Beverage,1,8.64,21.32,15.5,Festival Pass Holder,Mobile Pay,2,6.3,28527,Friday
+334,Riverbend,2025-07-18,Regular Day,VIP,Food,2,13.24,53.7,8.5,Single-Day Ticket,Mobile Pay,4,6.3,28527,Friday
+335,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,21.27,45.2,23.8,Festival Pass Holder,Mobile Pay,3,6.3,21060,Saturday
+336,Riverbend,2025-07-18,Regular Day,VIP,Beverage,3,8.96,30.8,5.6,Single-Day Ticket,Cash,2,6.3,28527,Friday
+337,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,30.28,31.82,26,Festival Pass Holder,Mobile Pay,4,6.3,31735,Sunday
+338,Riverbend,2025-07-19,Regular Day,General,Food,1,12.96,18.35,2.4,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+339,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,8.96,16.37,3.6,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+340,Riverbend,2025-07-19,Regular Day,General,Beverage,2,7.69,40.34,7.6,Festival Pass Holder,Mobile Pay,4,6.3,27567,Saturday
+341,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,3,13.18,40.71,7.4,Single-Day Ticket,Cash,1,6.3,31735,Sunday
+342,Riverbend,2025-07-18,Regular Day,General,Food,2,12.34,32.79,6.7,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+343,Riverbend,2025-07-18,Regular Day,General,Food,2,10.21,33.84,10.3,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+344,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,20.71,36.18,7.4,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+345,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,6.97,55.38,17.5,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+346,Riverbend,2025-07-18,Regular Day,VIP,Beverage,1,7.87,18.38,4.5,Festival Pass Holder,Credit Card,3,6.3,28527,Friday
+347,Riverbend,2025-07-19,Regular Day,General,Beverage,3,8.53,29.06,3.7,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+348,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,3,7.17,26.59,2.7,Single-Day Ticket,Mobile Pay,1,6.3,21060,Saturday
+349,Riverbend,2025-07-20,Headliner Day,General,Food,4,10.03,50.02,17.5,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+350,Skyline Sound,2025-06-13,Regular Day,General,Beverage,1,10.08,11.36,3,Festival Pass Holder,Mobile Pay,2,6.3,26677,Friday
+351,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,9.86,41.54,11.2,Single-Day Ticket,Credit Card,2,6.3,28784,Sunday
+352,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,12.82,30.92,3.3,Festival Pass Holder,Cash,2,6.3,31735,Sunday
+353,Riverbend,2025-07-19,Regular Day,VIP,Merchandise,2,28.52,14.65,2.6,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+354,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,1,10.8,12.07,7.3,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+355,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,1,8.31,5.4,7,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+356,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,10.62,22.21,5,Single-Day Ticket,Mobile Pay,2,6.3,26677,Friday
+357,Riverbend,2025-07-19,Regular Day,General,Food,4,11.13,40.74,12.8,Festival Pass Holder,Mobile Pay,1,6.3,27567,Saturday
+358,Riverbend,2025-07-19,Regular Day,General,Merchandise,2,27.73,31.36,12.7,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+359,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,31.47,56.48,15.3,Festival Pass Holder,Cash,2,6.3,26677,Friday
+360,Riverbend,2025-07-19,Regular Day,VIP,Merchandise,1,26.98,28.5,11.4,Festival Pass Holder,Mobile Pay,2,6.3,27567,Saturday
+361,Riverbend,2025-07-18,Regular Day,General,Food,1,12.1,19.72,11.5,Festival Pass Holder,Mobile Pay,3,6.3,28527,Friday
+362,Skyline Sound,2025-06-13,Regular Day,General,Food,1,13.7,9.24,3.5,Single-Day Ticket,Cash,1,6.3,26677,Friday
+363,Skyline Sound,2025-06-13,Regular Day,VIP,Food,2,9.66,22.58,5.9,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+364,Skyline Sound,2025-06-13,Regular Day,VIP,Food,4,8.32,29.36,2.3,Single-Day Ticket,Mobile Pay,4,6.3,26677,Friday
+365,Riverbend,2025-07-19,Regular Day,General,Food,3,13.62,60.81,16.3,Festival Pass Holder,Mobile Pay,2,6.3,27567,Saturday
+366,Skyline Sound,2025-06-15,Headliner Day,General,Food,4,11.19,42.66,4.7,Festival Pass Holder,Mobile Pay,1,6.3,31735,Sunday
+367,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,26.48,47.01,4.6,Single-Day Ticket,Mobile Pay,1,6.3,28527,Friday
+368,Riverbend,2025-07-18,Regular Day,General,Food,3,10.52,53.11,10.1,Festival Pass Holder,Mobile Pay,1,6.3,28527,Friday
+369,Skyline Sound,2025-06-13,Regular Day,General,Food,4,8.58,31.3,4.7,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+370,Riverbend,2025-07-19,Regular Day,General,Beverage,1,7.16,20.59,16.6,Festival Pass Holder,Credit Card,2,6.3,27567,Saturday
+371,Riverbend,2025-07-18,Regular Day,VIP,Beverage,1,6.73,30.46,9.3,Single-Day Ticket,Cash,1,6.3,28527,Friday
+372,Skyline Sound,2025-06-14,Regular Day,VIP,Merchandise,2,23.17,45.55,26.8,Single-Day Ticket,Cash,3,6.3,21060,Saturday
+373,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,7.08,20.73,5,Single-Day Ticket,Cash,1,6.3,26677,Friday
+374,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,22.28,48.38,20.9,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+375,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,7.84,13.43,3.3,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+376,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,9.13,18.53,5.4,Festival Pass Holder,Mobile Pay,1,6.3,21060,Saturday
+377,Riverbend,2025-07-19,Regular Day,General,Beverage,1,6.75,31.2,6.3,Single-Day Ticket,Mobile Pay,1,6.3,27567,Saturday
+378,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,10.57,34.14,4.7,Single-Day Ticket,Credit Card,2,6.3,31735,Sunday
+379,Skyline Sound,2025-06-14,Regular Day,General,Food,1,12.97,12.49,7.7,Single-Day Ticket,Mobile Pay,3,6.3,21060,Saturday
+380,Riverbend,2025-07-20,Headliner Day,General,Food,4,11.79,58.01,16.5,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+381,Riverbend,2025-07-19,Regular Day,General,Food,3,11.84,30.95,16.8,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+382,Riverbend,2025-07-18,Regular Day,General,Beverage,2,9.45,13.51,3.2,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+383,Riverbend,2025-07-18,Regular Day,VIP,Food,3,13.75,40.69,3.8,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+384,Skyline Sound,2025-06-13,Regular Day,General,Food,1,11.51,11.1,6.3,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+385,Skyline Sound,2025-06-14,Regular Day,General,Food,1,10.26,10.48,3.3,Festival Pass Holder,Cash,1,6.3,21060,Saturday
+386,Riverbend,2025-07-18,Regular Day,VIP,Beverage,3,6.06,56.93,10.4,Festival Pass Holder,Mobile Pay,1,6.3,28527,Friday
+387,Riverbend,2025-07-20,Headliner Day,General,Food,4,11.04,49.99,18.9,Single-Day Ticket,Cash,1,6.3,28784,Sunday
+388,Riverbend,2025-07-19,Regular Day,General,Beverage,2,8.18,38.07,16,Festival Pass Holder,Credit Card,2,6.3,27567,Saturday
+389,Skyline Sound,2025-06-15,Headliner Day,Backstage,Merchandise,2,23.5,47.57,25.2,Festival Pass Holder,Credit Card,2,6.3,31735,Sunday
+390,Riverbend,2025-07-20,Headliner Day,General,Food,2,11.17,22.33,7.2,Festival Pass Holder,Credit Card,3,6.3,28784,Sunday
+391,Riverbend,2025-07-19,Regular Day,General,Beverage,3,10.85,61.29,10.1,Single-Day Ticket,Mobile Pay,2,6.3,27567,Saturday
+392,Skyline Sound,2025-06-13,Regular Day,General,Food,2,9.04,20.81,2.2,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+393,Riverbend,2025-07-20,Headliner Day,General,Food,3,9.76,43.46,6.5,Festival Pass Holder,Mobile Pay,2,6.3,28784,Sunday
+394,Riverbend,2025-07-18,Regular Day,General,Beverage,1,8.72,45.76,10.2,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+395,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,29.01,24.51,13.5,Festival Pass Holder,Mobile Pay,2,6.3,26677,Friday
+396,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,13.7,27.38,3.6,Single-Day Ticket,Credit Card,2,6.3,31735,Sunday
+397,Riverbend,2025-07-19,Regular Day,General,Beverage,1,9.46,33.69,14.6,Single-Day Ticket,Credit Card,4,6.3,27567,Saturday
+398,Skyline Sound,2025-06-13,Regular Day,General,Food,2,8.15,13.56,4,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+399,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,8.32,9.22,3,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+400,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,6.15,2.83,3.9,Festival Pass Holder,Mobile Pay,4,6.3,21060,Saturday
+401,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,3,9.39,30.24,4,Festival Pass Holder,Credit Card,3,6.3,31735,Sunday
+402,Riverbend,2025-07-20,Headliner Day,General,Beverage,2,9.73,41.75,5.7,Festival Pass Holder,Mobile Pay,1,6.3,28784,Sunday
+403,Riverbend,2025-07-18,Regular Day,General,Food,1,11.62,34.28,16.1,Festival Pass Holder,Credit Card,4,6.3,28527,Friday
+404,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,7.98,10.4,5.5,Festival Pass Holder,Cash,1,6.3,26677,Friday
+405,Riverbend,2025-07-19,Regular Day,General,Beverage,2,6.5,23.55,11,Single-Day Ticket,Cash,1,6.3,27567,Saturday
+406,Riverbend,2025-07-18,Regular Day,General,Beverage,1,9.27,31.81,10.9,Festival Pass Holder,Credit Card,2,6.3,28527,Friday
+407,Skyline Sound,2025-06-13,Regular Day,General,Food,1,8.09,8.15,7.3,Festival Pass Holder,Mobile Pay,3,6.3,26677,Friday
+408,Riverbend,2025-07-18,Regular Day,General,Food,4,11.35,22.82,11,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+409,Skyline Sound,2025-06-13,Regular Day,VIP,Food,3,12.96,42.61,4.1,Single-Day Ticket,Mobile Pay,4,6.3,26677,Friday
+410,Riverbend,2025-07-20,Headliner Day,Backstage,Food,4,11.27,48.97,4.2,Festival Pass Holder,Mobile Pay,1,6.3,28784,Sunday
+411,Riverbend,2025-07-18,Regular Day,General,Food,1,12.18,15.9,11.5,Festival Pass Holder,Mobile Pay,4,6.3,28527,Friday
+412,Riverbend,2025-07-18,Regular Day,General,Food,3,13.15,51.57,6.2,Festival Pass Holder,Mobile Pay,1,6.3,28527,Friday
+413,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,32.97,63.91,17.6,Festival Pass Holder,Credit Card,2,6.3,31735,Sunday
+414,Riverbend,2025-07-18,Regular Day,General,Food,1,8.16,13.21,7.8,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+415,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,21.07,22.15,25.3,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+416,Skyline Sound,2025-06-13,Regular Day,VIP,Beverage,3,6.97,26.25,3.8,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+417,Skyline Sound,2025-06-13,Regular Day,VIP,Merchandise,1,26.23,31.1,14.3,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+418,Riverbend,2025-07-18,Regular Day,VIP,Food,1,10.01,31.88,13.1,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+419,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,8.26,9.65,4.6,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+420,Riverbend,2025-07-19,Regular Day,Backstage,Beverage,1,8.01,24.99,2.6,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+421,Riverbend,2025-07-19,Regular Day,General,Merchandise,2,32.5,28,17.9,Festival Pass Holder,Cash,3,6.3,27567,Saturday
+422,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,9.26,29.71,3.2,Single-Day Ticket,Mobile Pay,2,6.3,26677,Friday
+423,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,7.48,20.24,4.8,Single-Day Ticket,Credit Card,3,6.3,26677,Friday
+424,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,1,10.57,11.53,6,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+425,Riverbend,2025-07-18,Regular Day,General,Beverage,2,8.03,36.56,14.6,Festival Pass Holder,Mobile Pay,4,6.3,28527,Friday
+426,Riverbend,2025-07-19,Regular Day,VIP,Food,1,13.66,20.93,2.1,Festival Pass Holder,Mobile Pay,3,6.3,27567,Saturday
+427,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,8.06,16.47,4.4,Festival Pass Holder,Mobile Pay,4,6.3,31735,Sunday
+428,Riverbend,2025-07-20,Headliner Day,Backstage,Beverage,3,9.34,14.94,16.8,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+429,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,30.55,61.64,19.9,Single-Day Ticket,Mobile Pay,2,6.3,21060,Saturday
+430,Riverbend,2025-07-18,Regular Day,General,Beverage,2,6.16,38.26,7,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+431,Riverbend,2025-07-18,Regular Day,Backstage,Food,1,11.69,37.98,17.5,Festival Pass Holder,Mobile Pay,1,6.3,28527,Friday
+432,Riverbend,2025-07-20,Headliner Day,General,Merchandise,1,23.26,24.38,11.4,Festival Pass Holder,Credit Card,2,6.3,28784,Sunday
+433,Riverbend,2025-07-19,Regular Day,General,Food,4,10.11,72.79,9.2,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+434,Riverbend,2025-07-19,Regular Day,General,Food,3,13.32,48.66,10.8,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+435,Skyline Sound,2025-06-14,Regular Day,General,Food,4,10.96,45.15,3.6,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+436,Skyline Sound,2025-06-13,Regular Day,General,Food,4,12.64,53.69,2.7,Festival Pass Holder,Mobile Pay,2,6.3,26677,Friday
+437,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,10.97,12.06,10.6,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+438,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,6.99,4.3,5,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+439,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,2,10.12,10.83,15.3,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+440,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,10.51,47.36,17.9,Single-Day Ticket,Credit Card,2,6.3,28784,Sunday
+441,Riverbend,2025-07-18,Regular Day,General,Food,2,13.76,44.28,11,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+442,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,7.14,20.36,5.5,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+443,Riverbend,2025-07-18,Regular Day,General,Food,3,11.43,48.21,5.3,Festival Pass Holder,Credit Card,2,6.3,28527,Friday
+444,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,25.91,52.27,18.3,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+445,Skyline Sound,2025-06-14,Regular Day,Backstage,Food,3,10.06,34.04,1,Single-Day Ticket,Mobile Pay,2,6.3,21060,Saturday
+446,Riverbend,2025-07-19,Regular Day,Backstage,Beverage,2,7.44,32.53,11.8,Festival Pass Holder,Mobile Pay,4,6.3,27567,Saturday
+447,Riverbend,2025-07-20,Headliner Day,General,Food,3,8.49,45.82,6.7,Single-Day Ticket,Credit Card,1,6.3,28784,Sunday
+448,Riverbend,2025-07-19,Regular Day,General,Beverage,1,8.48,35.94,15.1,Festival Pass Holder,Credit Card,3,6.3,27567,Saturday
+449,Skyline Sound,2025-06-15,Headliner Day,General,Food,4,11.78,51.62,8.2,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+450,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,8.6,25.02,11.3,Festival Pass Holder,Mobile Pay,3,6.3,28784,Sunday
+451,Skyline Sound,2025-06-13,Regular Day,General,Food,1,10.79,9.41,7.3,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+452,Riverbend,2025-07-19,Regular Day,General,Merchandise,1,22.93,35.45,11.1,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+453,Riverbend,2025-07-20,Headliner Day,General,Beverage,1,6.99,35.65,4,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+454,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,30.03,60.78,25.2,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+455,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,28.05,55.22,24.2,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+456,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,32.08,66.43,23.9,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+457,Riverbend,2025-07-19,Regular Day,General,Food,2,13.29,40.28,6.4,Single-Day Ticket,Mobile Pay,4,6.3,27567,Saturday
+458,Skyline Sound,2025-06-15,Headliner Day,General,Food,2,12.38,23.68,10.4,Festival Pass Holder,Credit Card,3,6.3,31735,Sunday
+459,Riverbend,2025-07-18,Regular Day,VIP,Food,4,11.99,66.93,17.8,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+460,Riverbend,2025-07-19,Regular Day,General,Food,4,13.08,76.79,17.5,Single-Day Ticket,Mobile Pay,3,6.3,27567,Saturday
+461,Riverbend,2025-07-18,Regular Day,General,Beverage,1,8.1,54.39,16.7,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+462,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,31.39,65.01,20.7,Festival Pass Holder,Credit Card,2,6.3,26677,Friday
+463,Riverbend,2025-07-19,Regular Day,VIP,Merchandise,1,26.34,18.55,4.8,Single-Day Ticket,Credit Card,4,6.3,27567,Saturday
+464,Skyline Sound,2025-06-14,Regular Day,General,Beverage,3,10.63,31.73,3.3,Single-Day Ticket,Credit Card,2,6.3,21060,Saturday
+465,Riverbend,2025-07-19,Regular Day,VIP,Beverage,1,8.83,31.03,10.3,Festival Pass Holder,Credit Card,1,6.3,27567,Saturday
+466,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,2,6.53,39.4,15.9,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+467,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,31.77,31.56,5.9,Festival Pass Holder,Mobile Pay,3,6.3,28784,Sunday
+468,Riverbend,2025-07-18,Regular Day,General,Food,1,10.38,9.12,8.1,Festival Pass Holder,Credit Card,4,6.3,28527,Friday
+469,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,7.23,25.58,4.5,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+470,Skyline Sound,2025-06-13,Regular Day,Backstage,Merchandise,1,26.88,23.46,13,Single-Day Ticket,Cash,2,6.3,26677,Friday
+471,Skyline Sound,2025-06-15,Headliner Day,General,Food,3,13.37,38.81,9.5,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+472,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,3,6.35,19.34,1.2,Festival Pass Holder,Credit Card,2,6.3,21060,Saturday
+473,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,26.54,59.05,19.7,Single-Day Ticket,Mobile Pay,4,6.3,21060,Saturday
+474,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,28.6,55.93,23,Festival Pass Holder,Cash,2,6.3,26677,Friday
+475,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,25.58,49.16,15.7,Single-Day Ticket,Mobile Pay,4,6.3,31735,Sunday
+476,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,26.61,24.96,12.7,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+477,Skyline Sound,2025-06-14,Regular Day,General,Food,2,11.01,27,8.1,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+478,Riverbend,2025-07-20,Headliner Day,General,Food,3,10.83,19.57,18.1,Single-Day Ticket,Credit Card,4,6.3,28784,Sunday
+479,Riverbend,2025-07-20,Headliner Day,VIP,Beverage,3,9.73,29.09,7.5,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+480,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,3,7.71,31.32,3.2,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+481,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,10.27,22.31,5,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+482,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,6.77,16.99,3.8,Festival Pass Holder,Mobile Pay,2,6.3,31735,Sunday
+483,Riverbend,2025-07-20,Headliner Day,General,Food,1,9.71,31.43,16.9,Festival Pass Holder,Credit Card,4,6.3,28784,Sunday
+484,Skyline Sound,2025-06-13,Regular Day,VIP,Merchandise,2,30.35,60.9,17.4,Single-Day Ticket,Mobile Pay,2,6.3,26677,Friday
+485,Skyline Sound,2025-06-13,Regular Day,General,Food,2,12.03,26.6,6.2,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+486,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,1,9.53,15.05,7.5,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+487,Skyline Sound,2025-06-13,Regular Day,General,Food,2,13.69,28.55,5.4,Festival Pass Holder,Mobile Pay,1,6.3,26677,Friday
+488,Skyline Sound,2025-06-14,Regular Day,General,Food,3,10.29,29.25,6.2,Festival Pass Holder,Mobile Pay,1,6.3,21060,Saturday
+489,Riverbend,2025-07-18,Regular Day,General,Beverage,1,10.93,33.56,10.1,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+490,Riverbend,2025-07-18,Regular Day,General,Food,4,13.25,53.1,16.5,Single-Day Ticket,Mobile Pay,3,6.3,28527,Friday
+491,Riverbend,2025-07-20,Headliner Day,VIP,Food,1,12.92,7.57,6.5,Festival Pass Holder,Mobile Pay,2,6.3,28784,Sunday
+492,Riverbend,2025-07-18,Regular Day,General,Beverage,1,6.16,11.62,17.6,Festival Pass Holder,Credit Card,4,6.3,28527,Friday
+493,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,10.35,33.04,16.8,Festival Pass Holder,Credit Card,3,6.3,28784,Sunday
+494,Skyline Sound,2025-06-15,Headliner Day,Backstage,Food,2,12.13,21.57,10.3,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+495,Riverbend,2025-07-18,Regular Day,Backstage,Food,3,10.33,36.08,15.4,Festival Pass Holder,Credit Card,3,6.3,28527,Friday
+496,Riverbend,2025-07-18,Regular Day,VIP,Food,3,12.87,44.19,6.9,Festival Pass Holder,Credit Card,1,6.3,28527,Friday
+497,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,8.34,13.08,6.2,Single-Day Ticket,Credit Card,1,6.3,31735,Sunday
+498,Riverbend,2025-07-19,Regular Day,General,Food,3,13.35,2.71,6.9,Festival Pass Holder,Credit Card,3,6.3,27567,Saturday
+499,Skyline Sound,2025-06-13,Regular Day,VIP,Food,2,9.02,14.91,4.4,Festival Pass Holder,Credit Card,1,6.3,26677,Friday
+500,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,11.86,10.44,8.4,Festival Pass Holder,Mobile Pay,3,6.3,31735,Sunday
+501,Riverbend,2025-07-18,Regular Day,General,Beverage,3,7.24,32.25,6.1,Single-Day Ticket,Credit Card,1,6.3,28527,Friday
+502,Riverbend,2025-07-18,Regular Day,VIP,Food,4,9.5,76.72,13.9,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+503,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,10.3,32.27,6.2,Festival Pass Holder,Credit Card,3,6.3,28784,Sunday
+504,Skyline Sound,2025-06-13,Regular Day,General,Food,1,9.36,12,7.2,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+505,Skyline Sound,2025-06-14,Regular Day,Backstage,Beverage,1,10.95,10.89,3.9,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+506,Riverbend,2025-07-20,Headliner Day,General,Food,3,8.07,53.96,19.1,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+507,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,8.56,14.61,4.4,Festival Pass Holder,Cash,1,6.3,21060,Saturday
+508,Riverbend,2025-07-19,Regular Day,General,Food,3,12.84,42.95,9.7,Festival Pass Holder,Credit Card,4,6.3,27567,Saturday
+509,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,1,25.74,23.44,23.6,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+510,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,22.35,22.86,21.7,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+511,Skyline Sound,2025-06-14,Regular Day,VIP,Food,2,12.71,24.71,5.4,Single-Day Ticket,Credit Card,4,6.3,21060,Saturday
+512,Riverbend,2025-07-20,Headliner Day,VIP,Food,3,8.82,25.65,3.9,Single-Day Ticket,Mobile Pay,1,6.3,28784,Sunday
+513,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,1,32.5,35.48,26.5,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+514,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,2,6.01,13.3,4.3,Single-Day Ticket,Cash,2,6.3,31735,Sunday
+515,Skyline Sound,2025-06-14,Regular Day,VIP,Food,3,11.33,32.65,2.8,Single-Day Ticket,Mobile Pay,4,6.3,21060,Saturday
+516,Skyline Sound,2025-06-14,Regular Day,General,Food,2,10,20.44,2.6,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+517,Skyline Sound,2025-06-13,Regular Day,General,Beverage,2,8.3,16.35,1,Festival Pass Holder,Mobile Pay,1,6.3,26677,Friday
+518,Riverbend,2025-07-19,Regular Day,General,Beverage,1,6.91,8.87,5.9,Festival Pass Holder,Credit Card,2,6.3,27567,Saturday
+519,Skyline Sound,2025-06-13,Regular Day,General,Beverage,1,9.53,9.74,3.4,Single-Day Ticket,Mobile Pay,2,6.3,26677,Friday
+520,Riverbend,2025-07-18,Regular Day,General,Merchandise,2,28.05,29.42,12.5,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+521,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,10.22,31.74,9.2,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+522,Skyline Sound,2025-06-13,Regular Day,General,Food,1,9.05,4.18,5.6,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+523,Skyline Sound,2025-06-14,Regular Day,General,Beverage,1,7.8,6.72,3.2,Festival Pass Holder,Credit Card,4,6.3,21060,Saturday
+524,Riverbend,2025-07-19,Regular Day,General,Food,4,12.7,58.27,7.8,Festival Pass Holder,Mobile Pay,2,6.3,27567,Saturday
+525,Skyline Sound,2025-06-13,Regular Day,General,Food,1,9.12,7.04,3.4,Festival Pass Holder,Credit Card,4,6.3,26677,Friday
+526,Skyline Sound,2025-06-13,Regular Day,General,Food,1,10.98,18.54,8.7,Single-Day Ticket,Credit Card,4,6.3,26677,Friday
+527,Riverbend,2025-07-19,Regular Day,General,Food,4,9.35,60.49,6.4,Single-Day Ticket,Mobile Pay,1,6.3,27567,Saturday
+528,Riverbend,2025-07-19,Regular Day,General,Beverage,1,9.62,38.73,9.2,Festival Pass Holder,Credit Card,3,6.3,27567,Saturday
+529,Riverbend,2025-07-20,Headliner Day,General,Food,3,8.48,62.28,17.6,Festival Pass Holder,Mobile Pay,2,6.3,28784,Sunday
+530,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,3,10.41,36.79,6.5,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+531,Riverbend,2025-07-18,Regular Day,General,Beverage,2,10.35,31.69,16.2,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+532,Riverbend,2025-07-18,Regular Day,Backstage,Beverage,3,9.49,16.49,12.8,Single-Day Ticket,Credit Card,3,6.3,28527,Friday
+533,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,27.35,53.36,20,Festival Pass Holder,Credit Card,2,6.3,26677,Friday
+534,Riverbend,2025-07-19,Regular Day,VIP,Beverage,3,9.26,43.45,3.7,Single-Day Ticket,Cash,1,6.3,27567,Saturday
+535,Skyline Sound,2025-06-13,Regular Day,Backstage,Beverage,3,6.5,19.95,4.1,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+536,Skyline Sound,2025-06-13,Regular Day,General,Food,4,9.89,40.39,3.8,Single-Day Ticket,Credit Card,1,6.3,26677,Friday
+537,Skyline Sound,2025-06-15,Headliner Day,General,Beverage,1,10.72,14.68,4,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+538,Skyline Sound,2025-06-15,Headliner Day,VIP,Beverage,1,8.23,9.38,4.7,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+539,Skyline Sound,2025-06-15,Headliner Day,General,Food,1,13.05,15.45,6.2,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+540,Riverbend,2025-07-18,Regular Day,General,Food,3,13.95,24.1,2.5,Single-Day Ticket,Mobile Pay,2,6.3,28527,Friday
+541,Riverbend,2025-07-19,Regular Day,General,Food,2,12.8,26.72,15.1,Single-Day Ticket,Mobile Pay,1,6.3,27567,Saturday
+542,Riverbend,2025-07-19,Regular Day,General,Food,1,13.32,37.39,4.8,Festival Pass Holder,Mobile Pay,2,6.3,27567,Saturday
+543,Riverbend,2025-07-18,Regular Day,General,Food,1,12.52,16.93,2.8,Single-Day Ticket,Credit Card,4,6.3,28527,Friday
+544,Riverbend,2025-07-19,Regular Day,Backstage,Food,1,10.13,21.24,14.1,Single-Day Ticket,Credit Card,1,6.3,27567,Saturday
+545,Skyline Sound,2025-06-14,Regular Day,Backstage,Merchandise,2,27.2,52.54,16.6,Festival Pass Holder,Credit Card,1,6.3,21060,Saturday
+546,Skyline Sound,2025-06-14,Regular Day,General,Merchandise,2,23.64,45.33,18,Festival Pass Holder,Mobile Pay,4,6.3,21060,Saturday
+547,Skyline Sound,2025-06-15,Headliner Day,VIP,Food,3,8.7,23.97,3.6,Single-Day Ticket,Credit Card,3,6.3,31735,Sunday
+548,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,21.45,17.6,19.3,Single-Day Ticket,Mobile Pay,1,6.3,31735,Sunday
+549,Riverbend,2025-07-19,Regular Day,VIP,Food,1,10.11,2.66,7.1,Single-Day Ticket,Credit Card,2,6.3,27567,Saturday
+550,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,2,23.03,45.47,15.1,Single-Day Ticket,Mobile Pay,3,6.3,31735,Sunday
+551,Skyline Sound,2025-06-15,Headliner Day,Backstage,Merchandise,2,29.62,57.46,20.5,Single-Day Ticket,Mobile Pay,2,6.3,31735,Sunday
+552,Skyline Sound,2025-06-14,Regular Day,VIP,Food,3,11.24,37.04,1,Single-Day Ticket,Mobile Pay,2,6.3,21060,Saturday
+553,Skyline Sound,2025-06-13,Regular Day,General,Merchandise,2,25.4,51.68,25,Festival Pass Holder,Credit Card,3,6.3,26677,Friday
+554,Riverbend,2025-07-20,Headliner Day,General,Merchandise,2,31.7,42.93,15,Festival Pass Holder,Cash,3,6.3,28784,Sunday
+555,Skyline Sound,2025-06-15,Headliner Day,VIP,Merchandise,2,30.36,58.49,17.8,Single-Day Ticket,Credit Card,4,6.3,31735,Sunday
+556,Skyline Sound,2025-06-15,Headliner Day,General,Merchandise,1,33.84,33.48,18.1,Festival Pass Holder,Credit Card,1,6.3,31735,Sunday
+557,Skyline Sound,2025-06-13,Regular Day,General,Beverage,3,8.9,27.78,2.8,Single-Day Ticket,Credit Card,2,6.3,26677,Friday
+558,Skyline Sound,2025-06-14,Regular Day,VIP,Food,4,11.76,49.19,3.1,Single-Day Ticket,Credit Card,1,6.3,21060,Saturday
+559,Riverbend,2025-07-20,Headliner Day,General,Beverage,3,9.4,41.95,9.2,Single-Day Ticket,Mobile Pay,3,6.3,28784,Sunday
+560,Skyline Sound,2025-06-14,Regular Day,General,Beverage,2,9.85,22.94,1.8,Festival Pass Holder,Credit Card,3,6.3,21060,Saturday
